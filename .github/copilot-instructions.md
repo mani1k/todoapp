@@ -1,0 +1,3 @@
+- This repository contains a React frontend and Express backend for a blog manager application.
+- Use `npm install` to install dependencies and `npm run start` to launch both frontend and backend.
+- The frontend proxies `/api` calls to the backend on port 5000.
